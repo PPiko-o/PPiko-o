@@ -1,13 +1,13 @@
 {
- "key": "fb318459",
- "stars": 2,
+ "key": "adb08fd1",
+ "stars": 3,
  "contributions": 112,
- "repos": 2,
+ "repos": 3,
  "followers": 1,
  "languages": [
   [
    "AutoHotkey",
-   3794
+   151223
   ]
  ],
  "days": [
@@ -150,6 +150,24 @@
     "utility",
     "developer-tools",
     "windows-tool"
+   ]
+  },
+  {
+   "name": "fruit-Battlegrounds-macro",
+   "url": "https://github.com/PPiko-o/fruit-Battlegrounds-macro",
+   "text": "a macro for fruit battlegrounds using autohotkey V2 and pixel detection",
+   "fork": false,
+   "stars": 1,
+   "language": "AutoHotkey",
+   "topics": [
+    "autohotkey",
+    "roblox",
+    "autohotkey-v2",
+    "automation",
+    "ahk",
+    "ahk-script",
+    "macro",
+    "fruitbattleground"
    ]
   },
   {
